@@ -1,0 +1,71 @@
+.stopwatch-container {
+  max-width: 350px;
+  margin: 20px auto;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  background: #222;
+  color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.display {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #00ff00;
+}
+
+.controls,
+.lap-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.start {
+  background: #27ae60;
+  color: white;
+}
+.pause {
+  background: #f39c12;
+  color: white;
+}
+.reset {
+  background: #e74c3c;
+  color: white;
+}
+.lap {
+  background: #3498db;
+  color: white;
+}
+
+.lap-input-group input {
+  flex: 2;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.lap-list {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.lap-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #444;
+}

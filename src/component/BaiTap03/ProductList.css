@@ -1,0 +1,79 @@
+.product-wrapper {
+  padding: 20px;
+  background-color: #f4f7f6;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.product-header h2 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+.filter-section {
+  display: flex;
+  gap: 20px;
+  background: #655959;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.summary-section {
+  display: flex;
+  justify-content: space-around;
+  background: #323b41;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.total-price {
+  color: #e74c3c;
+  font-size: 1.1em;
+}
+
+.table-container {
+  background: #655959;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-table th, .product-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ba7d7d;
+}
+
+.product-table th {
+  background-color: #34495e;
+  color: rgb(152, 129, 129);
+}
+
+.table-footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+  color: #7f8c8d;
+  background: #171515;
+}
